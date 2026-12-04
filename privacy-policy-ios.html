@@ -1,128 +1,88 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Loop Dodge (iOS) — Privacy Policy</title>
+  <meta name="referrer" content="no-referrer">
+  <title>Loop Dodge · Privacy Policy</title>
   <style>
-    :root { color-scheme: dark; --bg:#080e1c; --panel:#111c32; --text:#eef3ff; --muted:#b5c4de; --accent:#72e4ef; }
-    * { box-sizing:border-box; }
-    html { scroll-behavior:smooth; }
-    body { max-width:820px; margin:0 auto; padding:64px 28px 72px; font:16px/1.75 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; color:var(--text); background:radial-gradient(ellipse at 20% 0%,#172a49 0%,transparent 48%),var(--bg); }
-    .brand { display:flex; align-items:center; gap:12px; margin-bottom:34px; color:var(--accent); font-size:13px; font-weight:750; letter-spacing:.18em; }
-    .orbit { width:30px; height:30px; border:2px solid var(--accent); border-radius:50%; position:relative; }
-    .orbit:after { content:""; position:absolute; width:8px; height:8px; border-radius:50%; top:-3px; right:1px; background:var(--text); box-shadow:0 0 12px #72e4ef80; }
-    h1 { font-size:clamp(32px,7vw,48px); line-height:1.1; letter-spacing:-.04em; margin:0 0 18px; }
-    h2 { font-size:22px; line-height:1.35; letter-spacing:-.02em; margin:38px 0 12px; padding-top:22px; border-top:1px solid #2b3b58; }
-    p,li { color:var(--muted); } p { margin:14px 0; } strong { color:var(--text); }
-    a { color:var(--accent); text-underline-offset:4px; overflow-wrap:anywhere; }
-    a:focus-visible { outline:2px solid var(--accent); outline-offset:5px; border-radius:3px; }
-    ul { padding-left:22px; } li { margin:8px 0; }
-    .updated { font-size:13px; line-height:1.55; color:#91a5c6; max-width:660px; }
-    .summary { background:linear-gradient(140deg,#182a43,#111c32); border:1px solid #304763; border-radius:22px; padding:22px 24px; margin:28px 0; }
-    .summary h2 { margin:0 0 10px; border:0; padding:0; font-size:18px; }
-    .summary p { margin:8px 0; }
-    .summary a { display:inline-block; margin-top:6px; font-weight:650; }
-    .section-nav { display:flex; flex-wrap:wrap; gap:10px; margin:26px 0 8px; }
-    .section-nav a { padding:8px 13px; border:1px solid #304763; border-radius:24px; text-decoration:none; font-size:13px; }
-    .section-nav a:hover { background:#1d304d; }
-    @media(max-width:480px) { body { padding:32px 22px 48px; } .summary { padding:20px; } h2 { margin-top:30px; } }
-    @media(prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } }
+    :root { color-scheme: dark; background: #0c1824; color: #d0dfe7; font: 16px/1.65 system-ui, sans-serif; }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    main { max-width: 48rem; margin: auto; padding: clamp(24px, 5vw, 54px) clamp(20px, 5vw, 48px) 64px; }
+    header { border-bottom: 1px solid #365060; padding-bottom: 22px; }
+    .brand { display: flex; align-items: center; gap: 12px; color: #82ecd6; font-size: .78rem; font-weight: 750; letter-spacing: .18em; }
+    .orbit { position: relative; display: inline-block; width: 28px; height: 28px; border: 1px solid #82ecd6; border-radius: 50%; box-shadow: inset 0 0 0 4px #0c1824, inset 0 0 0 5px #426779; }
+    .orbit::after { content: ""; position: absolute; right: 0; top: 1px; width: 7px; height: 7px; background: #82ecd6; border-radius: 50%; }
+    h1, h2 { color: #f2f7fb; line-height: 1.15; }
+    h1 { font-size: clamp(2.4rem, 8vw, 4rem); letter-spacing: -.055em; margin: 20px 0 8px; }
+    h2 { font-size: 1.45rem; letter-spacing: -.025em; margin: 0 0 12px; }
+    .updated { font-size: .88rem; color: #afc1cf; margin: 0; }
+    p { margin: 0 0 .85em; }
+    p:last-child { margin-bottom: 0; }
+    strong { color: #f2f7fb; }
+    section { padding: 24px 0 0; scroll-margin-top: 16px; }
+    .choices { margin-top: 22px; padding: 18px 20px; border: 1px solid #37585e; border-radius: 12px; background: #112a32; }
+    .choices h2 { color: #a4f4e2; }
+    a { color: #82ecd6; overflow-wrap: anywhere; text-underline-offset: .2em; }
+    a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+    nav { display: flex; gap: 0 18px; flex-wrap: wrap; border-bottom: 1px solid #365060; margin-top: 10px; padding-bottom: 6px; }
+    nav a { display: inline-flex; align-items: center; min-height: 44px; font-size: .9rem; }
   </style>
 </head>
 <body>
-  <div class="brand"><span class="orbit" aria-hidden="true"></span> LOOP DODGE</div>
   <main>
-  <h1>Your game. Your choices.</h1>
-  <p class="updated">Privacy policy · Updated November 11, 2026 — describes the upcoming version 2.1.4 Unity LevelPlay release. Earlier released versions use Google AdMob, as noted below.</p>
-  <section class="summary" aria-labelledby="privacy-summary">
-    <h2 id="privacy-summary">Privacy, at a glance</h2>
-    <p><strong>No player account.</strong> Your progress and custom photos stay on your device.</p>
-    <p><strong>Ads are your choice.</strong> Play without them, or watch an optional ad for a reward. Your regional privacy choices control what ad partners can use.</p>
-    <p><strong>You stay in control.</strong> Review your choices or turn rewarded ads off in the game's Settings.</p>
-    <a href="#advertising">How rewarded ads work</a>
-  </section>
-  <nav class="section-nav" aria-label="Policy sections"><a href="#advertising">Advertising</a><a href="#data-deletion">Your data</a><a href="#contact">Contact</a></nav>
-
-
-  <p>Loop Dodge ("the app") is a free mobile game. This policy explains what
-  data is collected when you play, by whom, and why. The short version: the
-  game has no player accounts, and complete saves and photos stay on your device.
-  Gameplay analytics and online content updates are disabled in this release. The app includes <strong>optional rewarded ads</strong> mediated by Unity LevelPlay, which play only when you choose to watch one, and <strong>optional
-  in-app purchases</strong> processed by Apple.</p>
-
-  <h2>Data stored on your device only</h2>
-  <p>Your progress (best score, gems, unlocked skins, trails, themes and tracks,
-  relics, missions, daily streak, settings) is stored locally on your device
-  and is never uploaded as a complete save. Gameplay statistics stay on your device. If you unlock the "My Photo" ball skin, the photo you
-  pick is processed and stored only on your device — it is never sent anywhere.
-  The app also keeps a small local log of unexpected errors (error message,
-  file name and line number, app version, platform) to help it recover
-  gracefully. The full log stays on the device and is not sent to a gameplay analytics service.</p>
-
-  <h2>Gameplay analytics and online content updates</h2>
-  <p>This release does not load GameAnalytics, send gameplay analytics events, fetch remote gameplay settings, or download game-content updates. There is no gameplay analytics consent prompt or setting in this release. Game updates are delivered through the app store.</p>
-  <p>Disabling these features does not delete records already received during earlier testing. For questions about those records, contact <a href="mailto:martinkhch@gmail.com">martinkhch@gmail.com</a>. Advertising and purchase services described below have their own data handling.</p>
-
-  <h2 id="advertising">Advertising (Unity LevelPlay)</h2>
-  <p>The upcoming release uses <strong>Unity LevelPlay</strong> with <strong>Unity Ads and ironSource</strong> for optional rewarded ads. An ad plays only when you choose an offered reward: a revive, doubled gems, daily gems, streak repair or a custom skin. There are no banners or automatic interstitial ads. You can play without watching ads.</p>
-  <p>After the home screen appears, the app checks regional privacy requirements using <strong>InMobi CMP</strong>. Opening the game does not start the advertising SDKs. Where consent is required, its choices appear before ads can load. If required permission is missing, declined, or cannot be checked, ads remain unavailable and you can keep playing. Other regions do not receive a blanket consent prompt. Revisit <strong>Settings &rarr; Ad privacy options</strong> to review regional choices or disable optional ads. Existing local opt-outs are preserved. Changing privacy choices after an advertising SDK has started prevents further ad requests for that session; restart the app to use the new choice.</p>
-  <p>The regional privacy check contacts InMobi to download the app's consent configuration and determine the applicable region from the network connection. Your choices are stored on the device and may be refreshed when required by the CMP configuration. InMobi also provides consent-interaction analytics and audit records to help operate the consent service and document privacy choices; these are separate from gameplay analytics. See <a href="https://advertising.inmobi.com/privacy-policy">InMobi's privacy policy</a> for its data handling and privacy-rights information.</p>
-  <p>When you allow ads, Unity's advertising services (including LevelPlay's Ad Quality component) may process device, app and user identifiers, IP address and approximate region, device model, operating system, language, ad views, interactions, app usage times, purchase history and diagnostics. These support ad delivery according to your privacy choices, measurement, service operation, ad quality and fraud prevention. This is separate from the disabled gameplay analytics feature. The game does not request precise location or send your custom photo or complete saved progress to advertising providers.</p>
-  <p>Advertising follows your <strong>regional privacy choices</strong>. Where consent is required, the consent form lets you accept, decline, or choose individual purposes and providers. Personalized ads may be used when your choices and device permissions allow them. The consent manager shares your selections with the configured ad providers using IAB TCF, Google's Additional Consent and US privacy signals. US choices to opt out of sale, sharing, or targeted advertising are also passed to both ad networks. If the required storage or vendor permission is declined, rewarded ads remain unavailable; you can continue playing without them. You can review your choices or turn rewarded ads off in Settings. Contextual ads also require data processing. You can review app tracking permissions in iOS Settings &rarr; Privacy &amp; Security &rarr; Tracking.</p>
-  <p>When you request your first rewarded ad, after any required regional privacy choices, iOS may separately ask for <strong>App Tracking Transparency</strong> permission before the advertising SDKs start. This request concerns using the device's advertising identifier for ad personalization and measurement across other companies' apps, subject to your regional privacy choices. You can decline Apple's request and still watch available rewarded ads and earn the same rewards. Regional privacy choices remain in effect for either answer. It respects Apple's permission and does not substitute another identifier to bypass a denial. Apple's SKAdNetwork may also be used for attribution. Changing system tracking permission invalidates cached ads until restart.</p>
-  <p>If you choose to report an ad using a provider's reporting or support feature, the provider may also receive the report and information you submit for that request.</p>
-  <p>Read the <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity Game Player and App User Privacy Policy</a> for provider data handling, retention and privacy-rights requests. Earlier released versions use Google AdMob and remain subject to <a href="https://policies.google.com/privacy">Google's privacy policy</a>.</p>
-
-  <h2>In-app purchases (Apple)</h2>
-  <p>The app offers optional in-app purchases — gem packs and the Ultra Pass —
-  that are never required to play. Purchases are processed entirely by
-  <strong>Apple</strong> through the App Store using your Apple Account.
-  <strong>We never see or store your name, payment card, billing address or
-  any other payment details</strong>; Apple handles the payment and gives the
-  app only a purchase confirmation. The app keeps a small local record of
-  completed transaction identifiers on your device so that a purchase is
-  not granted again when the store redelivers the same transaction.
-  <strong>Restore Purchases</strong> in the shop restores eligible permanent purchases,
-  such as Ultra Pass. Consumed gem packs are not restored as new gem grants.
-  Apple's handling of your purchase data is described in
-  <a href="https://www.apple.com/legal/privacy/data/en/app-store/">App Store
-  &amp; Privacy</a> and the <a href="https://www.apple.com/legal/privacy/">Apple
-  Privacy Policy</a>.</p>
-
-  <h2>Device permissions</h2>
-  <p>Version 2.1.4 may request Apple's tracking permission when you request your first rewarded ad; denying tracking does not remove ad or reward eligibility. It may also ask for
-  <strong>notification</strong> permission to send an optional local reminder
-  about your daily streak; the reminder is scheduled on your device and no
-  server is involved. If you choose the "My Photo" skin, the photo you select
-  is used only for that skin and stays on your device. Rating prompts, if
-  shown, use Apple's standard in-app review dialog.</p>
-
-  <h2>Children</h2>
-  <p>The app is intended for a general audience and is not directed to
-  children under 13. We do not knowingly collect personal data from children.
-  Ads follow regional privacy choices. If iOS restricts tracking permission, the app respects that restriction and keeps rewarded ads available.</p>
-
-  <h2 id="data-deletion">Data deletion</h2>
-  <p>This release has no player accounts or first-party save server. You can clear
-  your locally saved progress from inside the app at any time
-  using <strong>Settings → Reset all progress</strong> (which also deletes your
-  custom photo and the local error log), and uninstalling the app removes all
-  locally stored data. Eligible permanent purchases stay associated with your Apple
-  Account and can be restored after a reinstall; consumed gem packs cannot.
-  Resetting local progress does not delete store or advertising-provider records.
-  For provider data, use the privacy rights and contact options in their policies
-  linked above, or contact us for help directing a request. For records from earlier
-  gameplay-analytics testing, use the contact listed in that section above.</p>
-
-  <h2>Changes</h2>
-  <p>If this policy changes, the updated version will be posted at this address
-  with a new "last updated" date.</p>
-
-  <h2 id="contact">Contact</h2>
-  <p>Questions about this policy or your data:
-  <a href="mailto:mxtinix@gmail.com">mxtinix@gmail.com</a>. Help with the game:
-  <a href="support.html">Loop Dodge Support</a>.</p>
+    <header>
+      <div class="brand"><span class="orbit" aria-hidden="true"></span>LOOP DODGE</div>
+      <h1>Privacy Policy</h1>
+      <p class="updated">Mxtinix Games · iOS · Version 2.1.4 · December 4, 2026</p>
+      <p>This policy describes the advertising update in version 2.1.4. Earlier versions that include Google AdMob are covered by <a href="https://policies.google.com/privacy">Google’s privacy policy</a> for that service.</p>
+    </header>
+    <section class="choices" id="privacy-choices">
+      <h2>Your choices</h2>
+      <p>You can play Loop Dodge without watching a video or buying anything. To earn extras such as a revive or 50 daily gems, you can choose to watch a rewarded ad.</p>
+      <p>Open <strong>More → Settings → Manage Consent Choices</strong> to review or change your regional choices. The <strong>Rewarded ads</strong> switch hides video offers and any sponsor credit on the results screen.</p>
+    </section>
+    <nav aria-label="Policy sections">
+      <a href="#advertising">Advertising</a><a href="#local">Local data</a><a href="#purchases">Purchases</a><a href="#data-deletion">Data rights</a>
+    </nav>
+    <section id="advertising">
+      <h2>When advertising starts</h2>
+      <p>Each time you open the game, your first video reward request or completed run starts the regional ad check. Opening ad privacy settings also starts a check. Opening this policy or starting a run gives no advertising permission.</p>
+      <p>InMobi uses your network connection, including your IP address, to determine the applicable region and download the consent configuration. Where a choice is required, its form lets you accept, refuse or choose purposes and providers. It stores your choices on your device and may record form interactions for consent analytics and audit records. A local preference hides video offers after a refusal until a new check confirms your choices.</p>
+      <p>The consent manager shares applicable IAB TCF, Additional Consent and US privacy signals with the advertising services. These include applicable opt-outs of sale, sharing or targeted advertising. Changes after an advertising service has started can require an app restart. <a href="https://advertising.inmobi.com/privacy-policy" target="_blank" rel="noopener noreferrer">InMobi privacy policy</a></p>
+    </section>
+    <section>
+      <h2>Rewarded videos and sponsors</h2>
+      <p>Once the regional check allows ads and your ad switch is on, Loop Dodge can preload a video through Unity LevelPlay. Playback starts when you choose a reward. In regions requiring consent, declining required device storage or provider access keeps network videos off. If you allow the required access, videos can remain available with personalization turned off. Availability also depends on ad supply.</p>
+      <p>Unity Ads, ironSource, LevelPlay and its Ad Quality component may process device, app and user identifiers, IP address and approximate location, device model, operating system and language, app usage times, ad views and interactions, purchase history and diagnostics. They use this data for delivery, measurement, service operation, ad quality and fraud prevention. A provider can also receive information you submit in an ad report. <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" target="_blank" rel="noopener noreferrer">Unity player privacy policy</a></p>
+      <p>Meta Audience Network may process device identifiers, ad views, interactions and diagnostics for ad delivery, measurement and quality. Where consent applies, its participation depends on the applicable provider choice. Earlier versions of Loop Dodge used Google AdMob. <a href="https://www.facebook.com/privacy/policy/" target="_blank" rel="noopener noreferrer">Meta privacy policy</a> · <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google privacy policy</a></p>
+      <p>On iOS, Loop Dodge uses your existing tracking setting. It does not request new tracking permission. Rewarded videos can be available without cross-app tracking or Apple’s advertising identifier. If you previously allowed tracking, that permission applies subject to your regional choices. You can review it under <strong>Settings → Privacy &amp; Security → Tracking</strong>. Apple’s SKAdNetwork may be used for attribution.</p>
+      <p>A release with a sponsor can display its name on the results screen, including when network videos are unavailable. The name comes with the game. Everyone eligible to see the credit sees the same text. Displaying it sends no request, records no impressions or clicks, and gives the sponsor no player data. An existing Remove Ads purchase hides this credit.</p>
+    </section>
+    <section id="local">
+      <h2>What stays on your device</h2>
+      <p>Loop Dodge has no player accounts. Your progress, settings, unlocks, statistics and custom ball photo stay on your device. A small local error log can include an error message, file name, line number, app version and platform. The game does not send your complete save, custom photo or this log to ad providers.</p>
+      <p>Gameplay analytics, remote gameplay settings and downloaded content updates are disabled in this release. Updates come through the app store. An optional streak reminder is scheduled locally with your device’s permission. For records from earlier gameplay analytics testing, email <a href="mailto:martinkhch@gmail.com">martinkhch@gmail.com</a>.</p>
+    </section>
+    <section id="purchases">
+      <h2>Purchases and restores</h2>
+      <p>The App Store processes gem packs and Ultra Pass using your store account. The game receives confirmation and keeps transaction identifiers locally to prevent duplicate grants. The store handles your payment details. <strong>Restore Purchases</strong> in the shop recovers eligible permanent purchases. Consumed gems cannot be restored as a new grant.</p>
+      <p><a href="https://www.apple.com/legal/privacy/data/en/app-store/" target="_blank" rel="noopener noreferrer">App Store &amp; Privacy</a></p>
+    </section>
+    <section>
+      <h2>Younger players</h2>
+      <p>Loop Dodge is intended for a general audience aged 13 and over. We do not knowingly collect personal information from children under 13. Contact us if you believe a child has shared personal information with us.</p>
+    </section>
+    <section id="data-deletion">
+      <h2>Deletion and privacy rights</h2>
+      <p>Use <strong>More → Settings → Reset all progress</strong> to clear local gameplay progress and your custom photo. Stores and advertising providers manage their own records. Their policies above explain retention, access and deletion, including records kept for purchases, fraud prevention or legal obligations.</p>
+      <p>Depending on where you live, you may have rights to access, correct, erase or restrict processing of your data, object to certain uses, withdraw consent, or complain to your data protection authority. You can change regional consent in the game at any time. Withdrawing consent applies to future processing.</p>
+    </section>
+    <section id="contact">
+      <h2>Contact Mxtinix Games</h2>
+      <p>Email <a href="mailto:mxtinix@gmail.com">mxtinix@gmail.com</a> for privacy questions or help directing a data request. Include the service involved and keep passwords and payment details private. We post revisions here with an updated date.</p>
+    </section>
   </main>
 </body>
 </html>
