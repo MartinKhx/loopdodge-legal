@@ -1,110 +1,89 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Loop Dodge — Privacy Policy</title>
+  <meta name="referrer" content="no-referrer">
+  <title>Loop Dodge · Privacy Policy</title>
   <style>
-    body { max-width: 720px; margin: 40px auto; padding: 0 20px;
-           font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-           line-height: 1.6; color: #222; }
-    h1 { font-size: 28px; } h2 { font-size: 20px; margin-top: 32px; }
-    a { color: #0a7ea4; }
-    .updated { color: #777; font-size: 14px; }
+    :root { color-scheme: dark; background: #0c1824; color: #d0dfe7; font: 16px/1.65 system-ui, sans-serif; }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    main { max-width: 48rem; margin: auto; padding: clamp(24px, 5vw, 54px) clamp(20px, 5vw, 48px) 64px; }
+    header { border-bottom: 1px solid #365060; padding-bottom: 22px; }
+    .brand { display: flex; align-items: center; gap: 12px; color: #82ecd6; font-size: .78rem; font-weight: 750; letter-spacing: .18em; }
+    .orbit { position: relative; display: inline-block; width: 28px; height: 28px; border: 1px solid #82ecd6; border-radius: 50%; box-shadow: inset 0 0 0 4px #0c1824, inset 0 0 0 5px #426779; }
+    .orbit::after { content: ""; position: absolute; right: 0; top: 1px; width: 7px; height: 7px; background: #82ecd6; border-radius: 50%; }
+    h1, h2 { color: #f2f7fb; line-height: 1.15; }
+    h1 { font-size: clamp(2.4rem, 8vw, 4rem); letter-spacing: -.055em; margin: 20px 0 8px; }
+    h2 { font-size: 1.45rem; letter-spacing: -.025em; margin: 0 0 12px; }
+    .updated { font-size: .88rem; color: #afc1cf; margin: 0; }
+    p { margin: 0 0 .85em; }
+    p:last-child { margin-bottom: 0; }
+    strong { color: #f2f7fb; }
+    section { padding: 24px 0 0; scroll-margin-top: 16px; }
+    .choices { margin-top: 22px; padding: 18px 20px; border: 1px solid #37585e; border-radius: 12px; background: #112a32; }
+    .choices h2 { color: #a4f4e2; }
+    a { color: #82ecd6; overflow-wrap: anywhere; text-underline-offset: .2em; }
+    a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+    nav { display: flex; gap: 0 18px; flex-wrap: wrap; border-bottom: 1px solid #365060; margin-top: 10px; padding-bottom: 6px; }
+    nav a { display: inline-flex; align-items: center; min-height: 44px; font-size: .9rem; }
   </style>
 </head>
 <body>
-  <h1>Loop Dodge — Privacy Policy</h1>
-  <p class="updated">Last updated: September 19, 2026 — describes the upcoming version 2.1.4 Appodeal release. Earlier released versions use Google AdMob as noted below.</p>
-
-  <p>Loop Dodge ("the app") is a free mobile game. This policy explains what
-  data is collected when you play, by whom, and why. The short version: the
-  game has no player accounts. Saves and custom photos remain on your device.
-  Gameplay analytics and downloaded game-content updates are disabled in this release.
-  Advertising and purchases use the services described below.</p>
-
-  <h2>Data stored on your device only</h2>
-  <p>Your progress (best score, gems, unlocked skins and tracks, missions,
-  daily streak, settings) is stored locally. The complete save is never uploaded. Gameplay statistics stay on your device.
-  If you unlock the "My Photo" ball skin, the photo you pick is processed
-  and stored only on your device — it is never uploaded anywhere.
-  The app also keeps a small local log of unexpected errors (error message,
-  file name and line number, app version, platform) to help it recover
-  gracefully. The full log stays on the device and is not sent to a gameplay analytics service.</p>
-  <p>Automatic Android backup is <strong>disabled</strong> for this app, so
-  none of this on-device data (including your photo) is copied to Google Drive
-  or transferred to another device. Uninstalling the app permanently removes
-  all of it.</p>
-
-  <h2>Gameplay analytics and online content updates</h2>
-  <p>This release does not load GameAnalytics, send gameplay analytics events, fetch remote gameplay settings, or download game-content updates. There is no gameplay analytics consent prompt or setting in this release. Game updates are delivered through the app store.</p>
-  <p>Disabling these features does not delete records already received during earlier testing. For questions about those records, contact <a href="mailto:martinkhch@gmail.com">martinkhch@gmail.com</a>. Advertising and purchase services described below have their own data handling.</p>
-
-  <h2>Advertising (Appodeal)</h2>
-  <p>The upcoming release uses <strong>Appodeal</strong> to mediate optional rewarded ads,
-  with BidMachine, AppLovin, Unity Ads and Liftoff Monetize (Vungle) included as advertising partners. An ad plays
-  only when you choose an offered reward, such as a revive, doubled gems, daily gems,
-  streak repair or a custom skin. There are no banner or automatic interstitial ads.
-  You can play without watching ads.</p>
-  <p>Appodeal and the participating advertising providers may process device and app
-  identifiers, your IP address and approximate region, device model, operating system,
-  language, ad views and interactions, and diagnostic information. They use this data
-  to deliver and measure ads, prevent fraud and operate their advertising services.
-  This advertising reporting is separate from the disabled gameplay analytics feature.
-  The game does not request access to precise device location or send your photo or
-  complete saved progress to advertising providers.</p>
-  <p>The app requests <strong>non-personalized ads</strong>. This does not eliminate
-  data processing needed for contextual ad delivery, measurement and fraud prevention.
-  You can reset or delete the advertising ID in your device's privacy settings.</p>
-  <p>Where consent or privacy choices are required, the app uses Appodeal’s Stack Consent Manager before requesting ads. If that
-  process cannot complete, ads remain unavailable and gameplay continues. Where
-  offered, revisit <strong>Settings → Ad privacy options</strong> to change your
-  choices. Ads are paused for the rest of that app session after opening these
-  options, so cached ads cannot be reused with older privacy choices. Restart the
-  app to request new ads under the updated choices.</p>
-  <p>Read the providers' policies for their data handling, retention and privacy rights:
-  <a href="https://appodeal.com/privacy-policy/">Appodeal</a>,
-  <a href="https://www.bidmachine.com/privacy-policy">BidMachine</a>,
-  <a href="https://legal.applovin.com/privacy/">AppLovin</a>,
-  <a href="https://unity.com/legal/privacy-policy">Unity</a>, and
-  <a href="https://vungle.com/privacy/">Liftoff Monetize (Vungle)</a>.
-  Earlier released versions use Google AdMob; those versions remain subject to
-  <a href="https://policies.google.com/privacy">Google’s privacy policy</a>.</p>
-
-  <h2>In-app purchases (Google Play)</h2>
-  <p>The app offers optional in-app purchases — gem packs and Ultra Pass —
-  that are never required to play. Earlier versions also supported Remove Ads;
-  existing permanent entitlements are retained. Purchases are processed
-  entirely by <strong>Google Play</strong> using your Google account.
-  <strong>We never see or store your name, payment card, billing address or
-  any other payment details</strong>; Google Play handles the payment and gives
-  the app only a purchase confirmation. The app keeps a small local record of
-  completed transaction identifiers on your device so that a purchase is
-  not granted again when the store redelivers the same transaction.
-  <strong>Restore Purchases</strong> in the shop checks eligible permanent purchases,
-  such as Ultra Pass. Consumed gem packs are not restored as new gem grants.
-  Google's handling of your purchase data is described in the
-  <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
-
-  <h2>Children</h2>
-  <p>The app is intended for a general audience aged 13 and over and does not
-  knowingly collect personal data from children.</p>
-
-  <h2>Data deletion</h2>
-  <p>This release has no player accounts or first-party save server. You can clear
-  your locally saved progress from inside the app at any
-  time using <strong>Settings → Reset all progress</strong> (which also deletes
-  your custom photo), and uninstalling the app removes all locally stored
-  progress. Resetting local progress does not delete store or advertising-provider
-  records. For provider data, use the privacy rights and contact options in their
-  policies linked above, or contact us for help directing a request. For records
-  from earlier gameplay-analytics testing, use the contact listed in that section above.</p>
-
-  <h2>Changes</h2>
-  <p>If this policy changes, the updated version will be posted at this
-  address with a new "last updated" date.</p>
-
-  <h2>Contact</h2>
-  <p>Questions about this policy: <a href="mailto:mxtinix@gmail.com">mxtinix@gmail.com</a></p>
+  <main>
+    <header>
+      <div class="brand"><span class="orbit" aria-hidden="true"></span>LOOP DODGE</div>
+      <h1>Privacy Policy</h1>
+      <p class="updated">Mxtinix Games · Android · Version 2.1.4 · December 4, 2026</p>
+      <p>This policy describes the advertising update in version 2.1.4. Earlier versions that include Google AdMob are covered by <a href="https://policies.google.com/privacy">Google’s privacy policy</a> for that service.</p>
+    </header>
+    <section class="choices" id="privacy-choices">
+      <h2>Your choices</h2>
+      <p>You can play Loop Dodge without watching a video or buying anything. To earn extras such as a revive or 50 daily gems, you can choose to watch a rewarded ad.</p>
+      <p>Open <strong>More → Settings → Manage Consent Choices</strong> to review or change your regional choices. The <strong>Rewarded ads</strong> switch hides video offers and any sponsor credit on the results screen.</p>
+    </section>
+    <nav aria-label="Policy sections">
+      <a href="#advertising">Advertising</a><a href="#local">Local data</a><a href="#purchases">Purchases</a><a href="#data-deletion">Data rights</a>
+    </nav>
+    <section id="advertising">
+      <h2>When advertising starts</h2>
+      <p>Each time you open the game, your first video reward request or completed run starts the regional ad check. Opening ad privacy settings also starts a check. Opening this policy or starting a run gives no advertising permission.</p>
+      <p>InMobi uses your network connection, including your IP address, to determine the applicable region and download the consent configuration. Where a choice is required, its form lets you accept, refuse or choose purposes and providers. It stores your choices on your device and may record form interactions for consent analytics and audit records. A local preference hides video offers after a refusal until a new check confirms your choices.</p>
+      <p>The consent manager shares applicable IAB TCF, Additional Consent and US privacy signals with the advertising services. These include applicable opt-outs of sale, sharing or targeted advertising. Changes after an advertising service has started can require an app restart. <a href="https://advertising.inmobi.com/privacy-policy" target="_blank" rel="noopener noreferrer">InMobi privacy policy</a></p>
+    </section>
+    <section>
+      <h2>Rewarded videos and sponsors</h2>
+      <p>Once the regional check allows ads and your ad switch is on, Loop Dodge can preload a video through Unity LevelPlay. Playback starts when you choose a reward. In regions requiring consent, declining required device storage or provider access keeps network videos off. If you allow the required access, videos can remain available with personalization turned off. Availability also depends on ad supply.</p>
+      <p>Unity LevelPlay, ironSource and Ad Quality may process device, app and user identifiers, IP address and approximate location, device model, operating system and language, ad views, interactions and diagnostics. They use this data for delivery, measurement, service operation, ad quality and fraud prevention. A provider can also receive information you submit in an ad report. <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" target="_blank" rel="noopener noreferrer">Unity player privacy policy</a></p>
+      <p>Android test build 28 used the Unity Ads network. With rewarded ads enabled, its SDK could check which supported app stores were installed and send matching package names to Unity for ad bidding, delivery and measurement. It could also process app usage times and purchase history. The Android update uses ironSource and eligible Meta ads through LevelPlay. You can turn off rewarded ads in Settings and continue playing.</p>
+      <p>Meta Audience Network may process device identifiers, ad views, interactions and diagnostics for ad delivery, measurement and quality. Where consent applies, its participation depends on the applicable provider choice. Earlier versions of Loop Dodge used Google AdMob. <a href="https://www.facebook.com/privacy/policy/" target="_blank" rel="noopener noreferrer">Meta privacy policy</a> · <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google privacy policy</a></p>
+      <p>On Android, you can reset or delete your advertising ID in your device privacy settings.</p>
+      <p>A release with a sponsor can display its name on the results screen, including when network videos are unavailable. The name comes with the game. Everyone eligible to see the credit sees the same text. Displaying it sends no request, records no impressions or clicks, and gives the sponsor no player data. An existing Remove Ads purchase hides this credit.</p>
+    </section>
+    <section id="local">
+      <h2>What stays on your device</h2>
+      <p>Loop Dodge has no player accounts. Your progress, settings, unlocks, statistics and custom ball photo stay on your device. A small local error log can include an error message, file name, line number, app version and platform. The game does not send your complete save, custom photo or this log to ad providers.</p>
+      <p>Gameplay analytics, remote gameplay settings and downloaded content updates are disabled in this release. Updates come through the app store. An optional streak reminder is scheduled locally with your device’s permission. For records from earlier gameplay analytics testing, email <a href="mailto:martinkhch@gmail.com">martinkhch@gmail.com</a>.</p>
+    </section>
+    <section id="purchases">
+      <h2>Purchases and restores</h2>
+      <p>Google Play processes gem packs and Ultra Pass using your store account. The game receives confirmation and keeps transaction identifiers locally to prevent duplicate grants. The store handles your payment details. <strong>Restore Purchases</strong> in the shop recovers eligible permanent purchases. Consumed gems cannot be restored as a new grant.</p>
+      <p><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google privacy policy</a></p>
+    </section>
+    <section>
+      <h2>Younger players</h2>
+      <p>Loop Dodge is intended for a general audience aged 13 and over. We do not knowingly collect personal information from children under 13. Contact us if you believe a child has shared personal information with us.</p>
+    </section>
+    <section id="data-deletion">
+      <h2>Deletion and privacy rights</h2>
+      <p>Use <strong>More → Settings → Reset all progress</strong> to clear local gameplay progress and your custom photo. Stores and advertising providers manage their own records. Their policies above explain retention, access and deletion, including records kept for purchases, fraud prevention or legal obligations.</p>
+      <p>Depending on where you live, you may have rights to access, correct, erase or restrict processing of your data, object to certain uses, withdraw consent, or complain to your data protection authority. You can change regional consent in the game at any time. Withdrawing consent applies to future processing.</p>
+    </section>
+    <section id="contact">
+      <h2>Contact Mxtinix Games</h2>
+      <p>Email <a href="mailto:mxtinix@gmail.com">mxtinix@gmail.com</a> for privacy questions or help directing a data request. Include the service involved and keep passwords and payment details private. We post revisions here with an updated date.</p>
+    </section>
+  </main>
 </body>
 </html>
